@@ -1,7 +1,7 @@
 # GSAK-NG-Daten
 
 Offline-Daten für die App [GSAK-NG](https://gsak-ng.com): **Routing-Pakete je Land** für «Route hierher» ohne Netz und
-**Höhendaten je Land** (Höhenprofil offline, «Höhen aktualisieren»).
+**Höhendaten je Land** (Höhenprofil offline, «Höhen aktualisieren») sowie die **Souvenir-Termine** von geocaching.com.
 Die App lädt die Pakete direkt von hier, ohne Anmeldung. Der App-Code liegt nicht in diesem Repository.
 
 *Offline data for the GSAK-NG app: routing packages per country, downloaded by the app without sign-in. App code is not part of this repository.*
@@ -11,6 +11,7 @@ Die App lädt die Pakete direkt von hier, ohne Anmeldung. Der App-Code liegt nic
 | Ort | Inhalt |
 |---|---|
 | [`katalog.json`](katalog.json) | Verzeichnis aller Pakete (Land, Stand, Grösse, Prüfsumme, Download-Adressen). Die App liest nur diese Datei; ziehen die Pakete einmal um, ändern sich nur die Adressen hier. |
+| [`souvenirs.json`](souvenirs.json) | Souvenir-Termine von geocaching.com (#1672): je Eintrag Name mehrsprachig, Zeitraum, Art und der Link zur Ankuendigung. Groundspeak bietet keine Schnittstelle fuer kuenftige Souvenirs, darum wird diese Liste hier gepflegt; die App holt sie hoechstens einmal taeglich und arbeitet danach offline. Sie ist so gut, wie sie gepflegt wird - ein kurzfristig angekuendigtes Souvenir steht erst drin, wenn es jemand eingetragen hat. Die Tage zaehlen in UTC, so wie Groundspeak einen Souvenir-Tag zaehlt. |
 | [Releases](../../releases) | Die Pakete selbst, ein Release je Land und Stand, z. B. `routing-ch-2026-11-02`. Pakete über 1,9 GB sind in Teile `…zip.001`, `…zip.002` aufgeteilt. GitHub nimmt **höchstens 1000 Anhänge je Release**; die Höhendaten für Europa (1396 Kacheln) liegen darum in `hoehen-…-<stand>` und `hoehen-…-<stand>-teil2`. Der Katalog nennt je Kachel die genaue Adresse, für die App macht die Aufteilung keinen Unterschied. |
 | [`.github/workflows/hoehen.yml`](.github/workflows/hoehen.yml) | Höhendaten (#213): Copernicus DEM GLO-90 (Standard) bzw. GLO-30 → 1°-Kacheln SRTM-HGT (`.hgt.gz`) je Land bzw. Region (gleiche Gebiete wie der Routing-Verbund), Raster 3″ (1201², Standard) oder 1″ (3601², nur dieses liest Valhalla) → Release `hoehen-<quelle>-<raster>-<stand>` (eine Datei je Kachel) → Katalog, Abschnitt `hoehen`. Pull Requests messen nur (Grösse, Laufzeit, Valhalla-Probe). |
 | [`hoehen/bau-buildpc.sh`](hoehen/bau-buildpc.sh), [`hoehen/veroeffentlichen-buildpc.sh`](hoehen/veroeffentlichen-buildpc.sh) | Dieselben Schritte auf dem Build-PC, wenn die Menge für CI zu gross ist: ganz Europa in einem Lauf, Veröffentlichung mit automatischer Aufteilung auf mehrere Releases. |
