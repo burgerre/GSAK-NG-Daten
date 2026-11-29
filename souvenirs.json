@@ -1,0 +1,213 @@
+{
+  "format": 1,
+  "stand": "2026-11-29",
+  "hinweis": "Gepflegte Liste fuer GSAK-NG. Die App holt sie hoechstens einmal taeglich und arbeitet danach offline; sie benutzt die mitgelieferte Fassung nur, solange nie etwas geladen wurde. Termine aus den Ankuendigungen von Groundspeak; was dort nicht steht (etwa wie man ein Souvenir bekommt), bleibt hier leer und wird nicht erfunden. Die Liste ist so gut, wie sie gepflegt wird: Ein kurzfristig angekuendigtes Souvenir steht erst drin, wenn es jemand eingetragen hat. Die Tage zaehlen in UTC - so, wie Groundspeak einen Souvenir-Tag zaehlt.",
+  "souvenirs": [
+    {
+      "id": "unboxing-2026",
+      "name": {
+        "de": "Unboxing 2026",
+        "en": "Unboxing 2026"
+      },
+      "von": "2026-01-01",
+      "bis": "2026-01-08",
+      "art": "einmalig",
+      "quelle": "https://www.geocaching.com/blog/2025/12/bestatigte-souvenir-momente-im-jahr-2026/"
+    },
+    {
+      "id": "cito-2026-1",
+      "name": {
+        "de": "Cache In Trash Out, Saison 1",
+        "en": "Cache In Trash Out Season 1"
+      },
+      "von": "2026-03-01",
+      "bis": "2026-05-31",
+      "art": "einmalig",
+      "quelle": "https://www.geocaching.com/blog/2025/12/bestatigte-souvenir-momente-im-jahr-2026/"
+    },
+    {
+      "id": "pi-tag-2026",
+      "name": {
+        "de": "Pi-Tag",
+        "en": "Pi Day"
+      },
+      "von": "2026-03-13",
+      "bis": "2026-03-15",
+      "art": "einmalig",
+      "quelle": "https://www.geocaching.com/blog/2025/12/bestatigte-souvenir-momente-im-jahr-2026/"
+    },
+    {
+      "id": "tagundnachtgleiche-maerz-2026",
+      "name": {
+        "de": "März-Tagundnachtgleiche",
+        "en": "March Equinox"
+      },
+      "von": "2026-03-19",
+      "bis": "2026-03-22",
+      "art": "einmalig",
+      "quelle": "https://www.geocaching.com/blog/2025/12/bestatigte-souvenir-momente-im-jahr-2026/"
+    },
+    {
+      "id": "blue-switch-tag-2026",
+      "name": {
+        "de": "Blue Switch-Tag",
+        "en": "Blue Switch Day"
+      },
+      "von": "2026-05-01",
+      "bis": "2026-05-03",
+      "art": "einmalig",
+      "quelle": "https://www.geocaching.com/blog/2025/12/bestatigte-souvenir-momente-im-jahr-2026/"
+    },
+    {
+      "id": "blue-switch-tag-verstecker-2026",
+      "name": {
+        "de": "Blue Switch-Tag – Verstecker",
+        "en": "Blue Switch Day – Hider"
+      },
+      "von": "2026-05-01",
+      "bis": "2026-05-31",
+      "art": "einmalig",
+      "quelle": "https://www.geocaching.com/blog/2025/12/bestatigte-souvenir-momente-im-jahr-2026/"
+    },
+    {
+      "id": "sonnenwende-juni-2026",
+      "name": {
+        "de": "Juni-Sonnenwende",
+        "en": "June Solstice"
+      },
+      "von": "2026-06-20",
+      "bis": "2026-06-22",
+      "art": "einmalig",
+      "quelle": "https://www.geocaching.com/blog/2025/12/bestatigte-souvenir-momente-im-jahr-2026/"
+    },
+    {
+      "id": "geocaching-tag-2026",
+      "name": {
+        "de": "Internationaler Geocaching-Tag",
+        "en": "International Geocaching Day"
+      },
+      "von": "2026-08-14",
+      "bis": "2026-08-16",
+      "art": "einmalig",
+      "quelle": "https://www.geocaching.com/blog/2025/12/bestatigte-souvenir-momente-im-jahr-2026/"
+    },
+    {
+      "id": "geocaching-tag-verstecker-2026",
+      "name": {
+        "de": "Internationaler Geocaching-Tag – Verstecker",
+        "en": "International Geocaching Day – Hider"
+      },
+      "von": "2026-08-01",
+      "bis": "2026-08-31",
+      "art": "einmalig",
+      "quelle": "https://www.geocaching.com/blog/2025/12/bestatigte-souvenir-momente-im-jahr-2026/"
+    },
+    {
+      "id": "cito-2026-2",
+      "name": {
+        "de": "Cache In Trash Out, Saison 2",
+        "en": "Cache In Trash Out Season 2"
+      },
+      "von": "2026-09-01",
+      "bis": "2026-11-30",
+      "art": "einmalig",
+      "quelle": "https://www.geocaching.com/blog/2025/12/bestatigte-souvenir-momente-im-jahr-2026/"
+    },
+    {
+      "id": "tagundnachtgleiche-september-2026",
+      "name": {
+        "de": "September-Tagundnachtgleiche",
+        "en": "September Equinox"
+      },
+      "von": "2026-09-19",
+      "bis": "2026-09-22",
+      "art": "einmalig",
+      "quelle": "https://www.geocaching.com/blog/2025/12/bestatigte-souvenir-momente-im-jahr-2026/"
+    },
+    {
+      "id": "weltpostkartentag-2026",
+      "name": {
+        "de": "Weltpostkartentag",
+        "en": "World Postcard Day"
+      },
+      "von": "2026-09-27",
+      "bis": "2026-10-03",
+      "art": "einmalig",
+      "quelle": "https://www.geocaching.com/blog/2025/12/bestatigte-souvenir-momente-im-jahr-2026/"
+    },
+    {
+      "id": "earthcache-tag-2026",
+      "name": {
+        "de": "Internationaler EarthCache-Tag",
+        "en": "International EarthCache Day"
+      },
+      "von": "2026-10-09",
+      "bis": "2026-10-11",
+      "art": "einmalig",
+      "quelle": "https://www.geocaching.com/blog/2025/12/bestatigte-souvenir-momente-im-jahr-2026/"
+    },
+    {
+      "id": "adventure-tag-2026",
+      "name": {
+        "de": "Adventure-Tag",
+        "en": "Adventure Day"
+      },
+      "von": "2026-11-25",
+      "bis": "2026-11-29",
+      "art": "einmalig",
+      "quelle": "https://www.geocaching.com/blog/2025/12/bestatigte-souvenir-momente-im-jahr-2026/"
+    },
+    {
+      "id": "sonnenwende-dezember-2026",
+      "name": {
+        "de": "Dezember-Sonnenwende",
+        "en": "December Solstice"
+      },
+      "von": "2026-12-19",
+      "bis": "2026-12-21",
+      "art": "einmalig",
+      "quelle": "https://www.geocaching.com/blog/2025/12/bestatigte-souvenir-momente-im-jahr-2026/"
+    },
+    {
+      "id": "departure-2026",
+      "name": {
+        "de": "Departure 2026",
+        "en": "Departure 2026"
+      },
+      "von": "2026-12-24",
+      "bis": "2026-12-31",
+      "art": "einmalig",
+      "wie": {
+        "de": "Einen Geocache, ein Event oder eine Adventure-Lab-Station finden und loggen.",
+        "en": "Find and log a geocache, an event or an Adventure Lab stage."
+      },
+      "quelle": "https://www.geocaching.com/blog/2026/11/close-out-2026-with-one-new-souvenir-and-start-2027-with-another/"
+    },
+    {
+      "id": "arrival-2027",
+      "name": {
+        "de": "Arrival 2027",
+        "en": "Arrival 2027"
+      },
+      "von": "2027-01-01",
+      "bis": "2027-01-08",
+      "art": "einmalig",
+      "wie": {
+        "de": "Einen Geocache, ein Event oder eine Adventure-Lab-Station finden und loggen.",
+        "en": "Find and log a geocache, an event or an Adventure Lab stage."
+      },
+      "quelle": "https://www.geocaching.com/blog/2026/11/close-out-2026-with-one-new-souvenir-and-start-2027-with-another/"
+    },
+    {
+      "id": "verstecker-2026",
+      "name": {
+        "de": "2026 Verstecker-Souvenir",
+        "en": "2026 Hider Souvenir"
+      },
+      "von": "2026-01-01",
+      "bis": "2026-12-31",
+      "art": "einmalig",
+      "quelle": "https://www.geocaching.com/blog/2025/12/bestatigte-souvenir-momente-im-jahr-2026/"
+    }
+  ]
+}
